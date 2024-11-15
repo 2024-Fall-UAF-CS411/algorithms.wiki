@@ -31,3 +31,13 @@
 
 * [[Horner’s Rule]]
 * [[Binary Exponentiation]]
+
+## 6.6 Problem Reduction
+
+* [[Computing the Least Common Multiple]]
+* [[Counting Paths in a Graph]]
+* [[Reduction of Optimization Problems]]
+  - Maximization
+  - Minimization
+* [[Linear Programming]]
+* [[Reduction to Graph Problems]]
