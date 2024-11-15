@@ -3,3 +3,9 @@
 * Transformation to a simpler or more convenient instance of the same problem: instance simplification
 * Transformation to a different representation of the same instance: representation change
 * Transformation to an instance of a different problem for which an algorithm is already available: problem reduction
+
+## 6.1 Presorting
+
+* [[Checking element uniqueness in an array]]
+* [[Computing a mode]]
+* [[Searching]]
