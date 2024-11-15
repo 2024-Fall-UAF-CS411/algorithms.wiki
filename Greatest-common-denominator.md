@@ -16,3 +16,6 @@ func gcd(int m, int n)
      n = r
 ```
 
+## Analyze
+
+`gcd(n) \in \Theta(n)`
