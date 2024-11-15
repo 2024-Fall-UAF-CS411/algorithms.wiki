@@ -18,4 +18,5 @@ func gcd(int m, int n)
 
 ## Analyze
 
-`gcd(n) \in \Theta(n)`
+Upper bound (might be better than this)
+`gcd(n) \in O(n)`
