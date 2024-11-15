@@ -9,3 +9,10 @@
 * [[Checking element uniqueness in an array]]
 * [[Computing a mode]]
 * [[Searching]]
+
+## 6.2 Gaussian Elimination
+
+* [[Gaussian Elimination]]
+* [[LU Decomposition]]
+* [[Computing a Matrix Inverse]]
+* [[Computing a Determinant]]
