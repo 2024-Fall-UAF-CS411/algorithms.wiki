@@ -16,3 +16,8 @@
 * [[LU Decomposition]]
 * [[Computing a Matrix Inverse]]
 * [[Computing a Determinant]]
+
+## 6.3 Balanced Search Trees
+
+* [[AVL Trees]]
+* [[2-3 Trees]]
