@@ -40,3 +40,6 @@
   - Representations
       * Adjacency matrix
       * Adjacency list
+* Trees
+* Sets
+* Dictionaries
