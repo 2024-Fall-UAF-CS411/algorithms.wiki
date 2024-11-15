@@ -6,5 +6,13 @@ The greatest common denominator of two non-negative integers is the largest inte
 
 ## Example algorithm: Euclid's algorithm
 
-Put some basic pseudo-code here
+```
+func gcd(int m, int n) 
+
+   while n != 0:
+      
+     r = m % n
+     m = n
+     n = r
+```
 
