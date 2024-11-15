@@ -6,3 +6,5 @@ The greatest common denominator of two non-negative integers is the largest inte
 
 ## Example algorithm: Euclid's algorithm
 
+Put some basic pseudo-code here
+
