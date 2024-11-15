@@ -15,11 +15,16 @@
 func match(text[0..n-1], key[0..m-1]) -> int
 
    for i in 0 to n-m:
+
       j = 0
+
       while j<m and key[j]==text[i+j]
+
          j += 1
+
          if j==m:
             return i
+
    return -1
 ```
 
