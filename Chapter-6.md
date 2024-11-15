@@ -21,3 +21,13 @@
 
 * [[AVL Trees]]
 * [[2-3 Trees]]
+
+## 6.4 Heaps and Heapsort
+
+* [[Heaps]]
+* [[Heapsort]]
+
+## 6.5 Horner’s Rule and Binary Exponentiation
+
+* [[Horner’s Rule]]
+* [[Binary Exponentiation]]
