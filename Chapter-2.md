@@ -36,7 +36,27 @@
 5. Solve the recurrence or, at least, ascertain the order of growth of its solution.
 
 ## 2.5 Example: Computing the nth Fibonacci Number
+The Fibonacci Sequence is a homogenous second-order linear recurrence with constant coefficients. To find the next number in the series, you sum the two numbers preceding it. The pseudo-code for finding this by recursing to the beginning is:
+```
+func fiboCreator(n)
+   if n <= 1 return n
+   else return fiboCreator(n - 1) + fiboCreator(n - 2)
+```
+Time complexity: Theta(x^n)
 
+This is all very good if you want a number relatively early on in the Fibonacci Sequence, but what if you want the 400,000th number? That is going to take a LOT of time to compute.
+
+Consider the much more time-efficient approach where you add as you go:
+```
+func fabulousFiboFinder(n)
+   FibArray[0] = 0
+   FibArray[1] = 1
+   for index = 2 to index = n
+      FibArray[index] = FibArray[index - 1] + FibArray[index - 2]
+      index = index + 1
+   return FibArray[n]
+```
+This algorithm only makes n - 1 additions
 
 ## 2.6 Empirical Analysis of Algorithms
 
