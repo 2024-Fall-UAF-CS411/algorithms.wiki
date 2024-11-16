@@ -1,0 +1,19 @@
+# Definition
+Gaussian Elimination is a algorithm to solve system of equations.
+# Example
+The system of equations will be of n linear equations with n unknowns
+
+```
+1. Take your system of equations and make them into a matrix form:
+A = |a11 a12| , b = |b1|
+    |a21 a22| ,     |b2|
+2. Then convert your matrix into a upper triangular matrix:
+A' = |a11' a12'| , b = |b1'|
+     |0   a22'| ,      |b2'|
+
+```
+
+## Analyze
+
+Upper bound (might be better than this)
+`gcd(n) \in O(n)`
