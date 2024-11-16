@@ -1,1 +1,2 @@
 # Definition
+Quicksort is a sorting algorithm that utilizes the divide-and-conquer approach. By choosing a pivot from a list, it splits the list in two starting from the pivot. Within each part of the split list, a new pivot is chosen and the list continues to split recursively. (NOT DONE)
