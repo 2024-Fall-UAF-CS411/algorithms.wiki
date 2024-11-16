@@ -56,7 +56,7 @@ func fabulousFiboFinder(n)
       index = index + 1
    return FibArray[n]
 ```
-This algorithm only makes n - 1 additions
+This algorithm only makes n - 1 additions, making this algorithm O(n).
 
 ## 2.6 Empirical Analysis of Algorithms
 
