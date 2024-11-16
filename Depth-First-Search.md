@@ -13,6 +13,7 @@ Algorithm for traversing/searching tree or graph data structures. It starts at t
 
 ## Example algorithm: DFS (Recursive)
 
+Pseudo-code:
 ```
 func dfs(graph, node, visited)
     
@@ -24,6 +25,12 @@ func dfs(graph, node, visited)
 ```
 
 ## Analyze
-- Time Complexity:
-+ test
+- Time Complexity: O(V + E)
+   - V = number of nodes (vertices)
+   - E = number of edges
+   - Worst Case: DFS visits every node and edge.
+- Space Complexity: O(V)
+   - In the worst case, the space is used by the recursion stack or the stack for visited nodes
+      - Can be as large as the number of vertices (V).
+
 
